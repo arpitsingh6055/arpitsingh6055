@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://myportfolio-arpit-9005.vercel.app/">
+<a href="https://myportfolio-ten-theta-86.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://myportfolio-arpit-9005.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg"><img src="./assets/buttons/portfolio-light.svg" height="40" alt="Portfolio"></picture></a>&nbsp;
+  <a href="https://myportfolio-ten-theta-86.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg"><img src="./assets/buttons/portfolio-light.svg" height="40" alt="Portfolio"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/arpit45/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg"><img src="./assets/buttons/linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>&nbsp;
-  <a href="https://myportfolio-arpit-9005.vercel.app/assets/Arpit_Singh_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/cv-dark.svg"><img src="./assets/buttons/cv-light.svg" height="40" alt="CV (PDF)"></picture></a>&nbsp;
+  <a href="https://myportfolio-ten-theta-86.vercel.app/assets/Arpit_Singh_CV.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/cv-dark.svg"><img src="./assets/buttons/cv-light.svg" height="40" alt="CV (PDF)"></picture></a>&nbsp;
   <a href="mailto:pgp26arpitsingh@imt.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg"><img src="./assets/buttons/email-light.svg" height="40" alt="Email"></picture></a>&nbsp;
   <a href="https://leetcode.com/arpit/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/leetcode-dark.svg"><img src="./assets/buttons/leetcode-light.svg" height="40" alt="LeetCode"></picture></a>
 </p>
@@ -128,7 +128,7 @@ Cycle data is among the most sensitive data a phone holds, and most trackers kee
 | :-- | :-- | :-- |
 | [**Pacman Master**](https://packmanmaster.vercel.app/) | A browser Pac-Man with keyboard controls, two chasing ghosts, power dots and collision detection. | JavaScript, HTML5 Canvas |
 | [**PranaTwin-T2D**](https://github.com/arpitsingh6055/PranaTwin_T2D_Project) | A research proof of concept for the Happiest Health Digital Twin Challenge 2026: a clinician-facing glucose-forecast "digital twin" that fuses a synthetic health record with a replayed wearable stream. Synthetic data only; not for patient care. | FastAPI, scikit-learn, React, WebSockets |
-| [**MY_PORTFOLIO**](https://github.com/arpitsingh6055/MY_PORTFOLIO) | The source of my [portfolio site](https://myportfolio-arpit-9005.vercel.app/), which tells the longer story with photos. | HTML, CSS, JavaScript on Vercel |
+| [**MY_PORTFOLIO**](https://github.com/arpitsingh6055/MY_PORTFOLIO) | The source of my [portfolio site](https://myportfolio-ten-theta-86.vercel.app/), which tells the longer story with photos. | HTML, CSS, JavaScript on Vercel |
 
 ## Tools, and where I actually used them
 
@@ -168,6 +168,6 @@ The longest ride so far was Pune to Shirdi and back with friends from AIT: 180 k
 
 <a href="mailto:pgp26arpitsingh@imt.ac.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/email-dark.svg"><img src="./assets/buttons/email-light.svg" height="40" alt="Email"></picture></a>&nbsp;
 <a href="https://www.linkedin.com/in/arpit45/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/linkedin-dark.svg"><img src="./assets/buttons/linkedin-light.svg" height="40" alt="LinkedIn"></picture></a>&nbsp;
-<a href="https://myportfolio-arpit-9005.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg"><img src="./assets/buttons/portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
+<a href="https://myportfolio-ten-theta-86.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/portfolio-dark.svg"><img src="./assets/buttons/portfolio-light.svg" height="40" alt="Portfolio"></picture></a>
 
 </div>
