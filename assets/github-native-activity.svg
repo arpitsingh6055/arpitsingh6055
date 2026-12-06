@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="154" viewBox="0 0 1120 154" role="img" aria-labelledby="t d">
+<title id="t">GitHub-native activity</title><desc id="d">This profile README avoids third-party statistics images. GitHub renders the contribution graph natively on the profile.</desc>
+<rect width="1120" height="154" rx="12" fill="#0E1728" stroke="#30445D"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="28" y="40" fill="#93C5FD" font-size="12" font-weight="700" letter-spacing="1.7">GITHUB-NATIVE ACTIVITY</text>
+<text x="28" y="77" fill="#F8FAFC" font-size="21" font-weight="700">No third-party stats snapshot.</text>
+<text x="28" y="105" fill="#B7C5D8" font-size="13">GitHub’s own contribution graph stays on your profile and remains the source of truth.</text>
+<g transform="translate(842 38)"><rect width="48" height="48" rx="8" fill="#183B34"/><path d="M12 33V25h7v8m4 0V16h7v17m4 0V21h7v12" fill="none" stroke="#6EE7B7" stroke-width="3" stroke-linecap="round"/><rect x="60" width="48" height="48" rx="8" fill="#1B2F4D"/><path d="M72 16h24M72 24h24M72 32h16" stroke="#93C5FD" stroke-width="3" stroke-linecap="round"/><rect x="120" width="48" height="48" rx="8" fill="#3A2A1A"/><path d="M136 24l7 7 14-16" fill="none" stroke="#FCD34D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="926" y="112" text-anchor="middle" fill="#8EA4BE" font-size="10" letter-spacing="1">REPOS · ACTIVITY · CONTRIBUTIONS</text></g></svg>

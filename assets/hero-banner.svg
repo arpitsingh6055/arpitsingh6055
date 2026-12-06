@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="276" viewBox="0 0 1200 276" role="img" aria-labelledby="title desc">
+<title id="title">Arpit Singh — Product thinking, engineering, workflow systems</title>
+<desc id="desc">A dark navy to cyan gradient banner with a geometric grid and the name Arpit Singh.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#101A31"/><stop offset="0.52" stop-color="#123B63"/><stop offset="1" stop-color="#087F8C"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#67E8F9" stop-opacity=".85"/><stop offset="1" stop-color="#14B8A6" stop-opacity=".08"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#CFFAFE" stroke-opacity=".075" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="276" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="276" rx="18" fill="url(#grid)"/>
+<path d="M0 226 C210 193 365 265 566 231 S967 190 1200 229 V276 H0Z" fill="#07111F" fill-opacity=".35"/>
+<path d="M0 240 C245 202 405 270 635 239 S1004 204 1200 238" fill="none" stroke="url(#edge)" stroke-width="2"/>
+<g fill="none" stroke="#A5F3FC" stroke-opacity=".22">
+ <circle cx="1010" cy="72" r="104" stroke-width="1.5"/><circle cx="1010" cy="72" r="76" stroke-dasharray="5 8"/>
+ <path d="M920 72h180M1010 -18v180M902 18l216 108M1118 18L902 126"/>
+ <circle cx="1010" cy="72" r="8" fill="#A5F3FC" fill-opacity=".55" stroke="none"/>
+</g>
+<g fill="#DFFBFF" fill-opacity=".78"><circle cx="142" cy="52" r="2"/><circle cx="190" cy="89" r="2"/><circle cx="247" cy="47" r="1.6"/><circle cx="1090" cy="186" r="2"/><circle cx="1148" cy="151" r="1.5"/></g>
+<text x="600" y="119" text-anchor="middle" fill="#FFFFFF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="58" font-weight="750" letter-spacing="2">ARPIT SINGH</text>
+<text x="600" y="165" text-anchor="middle" fill="#E0F7FA" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="650" letter-spacing="2.2">PRODUCT THINKING  ·  ENGINEERING  ·  WORKFLOW SYSTEMS</text>
+<text x="600" y="205" text-anchor="middle" fill="#C5EAF2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="3.2">BUILDING SOFTWARE THAT MAKES COMPLEX WORK EASIER TO RUN</text>
+</svg>
