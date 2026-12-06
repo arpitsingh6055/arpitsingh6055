@@ -1,15 +1,12 @@
-<!-- ===================== HERO ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:123C69,100:06B6D4&text=ARPIT%20SINGH&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=PRODUCT%20THINKING%20%C2%B7%20ENGINEERING%20%C2%B7%20AGENTIC%20AI&descAlignY=59&descSize=15&animation=fadeIn" width="100%" alt="Arpit Singh — Product Thinking, Engineering, Agentic AI" />
+# Arpit Singh
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=700&color=0891B2&center=true&vCenter=true&width=700&lines=Building+systems%2C+not+just+demos.;Learning+to+turn+customer+problems+into+products.;Exploring+reliable+agentic+AI+workflows.;From+engineering+execution+to+product+strategy."><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=700&color=0891B2&center=true&vCenter=true&width=700&lines=Building+systems%2C+not+just+demos.;Learning+to+turn+customer+problems+into+products.;Exploring+reliable+agentic+AI+workflows.;From+engineering+execution+to+product+strategy." alt="Animated introduction" /></a>
+**Product-minded engineer · Backend, cloud & workflow products**
 
-<p>
-  <a href="https://www.linkedin.com/in/arpit45"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Arpit6055"><img src="https://img.shields.io/badge/GitHub-Explore_my_work-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://leetcode.com/arpit/"><img src="https://img.shields.io/badge/LeetCode-Problem_solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-</p>
+I build software that makes complex workflows easier to run—from release automation to independent user-facing products.
+
+[Portfolio](https://myportfolio-arpit-9005.vercel.app/) · [GitHub](https://github.com/arpitsingh6055) · [LinkedIn](https://www.linkedin.com/in/arpit45/) · [Resume](https://myportfolio-arpit-9005.vercel.app/assets/Arpit_Singh_CV.pdf)
 
 </div>
 
@@ -17,18 +14,16 @@
 
 ## `01` · The short version
 
-I’m an **engineer by training, product thinker by intent, and builder by habit**. I’m pursuing a **PGDM (Core) at IMT Ghaziabad (2026–2028)** after working on backend systems, cloud infrastructure, deployment automation, and security in enterprise environments.
+I bring together **backend and cloud engineering** with **hands-on product development**. At Oracle Financial Services, I built and automated tools for banking-software deployment, release visibility, and operational security. Independently, I’ve shipped a job-search browser extension and developed an offline-first Android app.
 
-Right now, I’m going deeper into **product development and agentic AI**: how to find worthwhile problems, design useful workflows, build systems that can act through tools, and evaluate whether they work reliably for real users.
-
-> **My north star:** connect technical feasibility with customer value—and make the result measurable.
+I’m pursuing a **PGDM (Core) at IMT Ghaziabad (2026–2028)**, with a focus on connecting technical execution to customer and business outcomes.
 
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="33%"><img src="https://img.shields.io/badge/01-PRODUCT-0F766E?style=for-the-badge" alt="Product"/><br/><b>Find the right problem</b><br/><sub>Discovery · JTBD · Prioritisation · Metrics</sub></td>
-    <td align="center" width="33%"><img src="https://img.shields.io/badge/02-AGENTIC_AI-0369A1?style=for-the-badge" alt="Agentic AI"/><br/><b>Design useful intelligence</b><br/><sub>Tool use · State · Evaluation · Guardrails</sub></td>
-    <td align="center" width="33%"><img src="https://img.shields.io/badge/03-ENGINEERING-4338CA?style=for-the-badge" alt="Engineering"/><br/><b>Make it work in reality</b><br/><sub>APIs · Cloud · Automation · Reliability</sub></td>
+    <td align="center" width="33%"><b>PRODUCT</b><br/><sub>Workflow design · User control · Practical delivery</sub></td>
+    <td align="center" width="33%"><b>ENGINEERING</b><br/><sub>Backend · APIs · Cloud · Automation</sub></td>
+    <td align="center" width="33%"><b>RELIABILITY</b><br/><sub>Security · Recovery · Observability · Maintainability</sub></td>
   </tr>
 </table>
 </div>
@@ -38,41 +33,37 @@ Right now, I’m going deeper into **product development and agentic AI**: how t
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Product development</h3>
+      <h3>Product & workflows</h3>
       <ul>
-        <li>Customer discovery and problem framing</li>
-        <li>Jobs to Be Done, user journeys, and product requirements</li>
-        <li>Prioritisation, experiment design, and product metrics</li>
-        <li>Balancing user value, business impact, and feasibility</li>
+        <li>Turn recurring user and operational problems into usable workflows</li>
+        <li>Make approval, exception handling, and user control part of the design</li>
+        <li>Connect product decisions to technical and operational constraints</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Agentic AI</h3>
+      <h3>Backend & cloud engineering</h3>
       <ul>
-        <li>LLM tool use and multi-step workflow orchestration</li>
-        <li>Retrieval, context, memory, and state management</li>
-        <li>Evaluation, human-in-the-loop design, and guardrails</li>
-        <li>Reliability, latency, observability, and cost trade-offs</li>
+        <li>Backend services, REST APIs, and asynchronous workflows</li>
+        <li>Cloud infrastructure, CI/CD, and deployment automation</li>
+        <li>Monitoring, rollback, patching, and security hardening</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ Product engineering</h3>
+      <h3>AI-supported products</h3>
       <ul>
-        <li>Backend APIs and event-driven services</li>
-        <li>Cloud-native infrastructure and CI/CD</li>
-        <li>Security, monitoring, and deployment automation</li>
-        <li>Taking a prototype toward a maintainable system</li>
+        <li>AI-assisted upgrade-readiness tooling and job-search workflows</li>
+        <li>Human review for consequential or uncertain actions</li>
+        <li>Build around useful outcomes, not AI as a feature on its own</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>📈 Business lens</h3>
+      <h3>Privacy & operational quality</h3>
       <ul>
-        <li>Translate technical choices into customer outcomes</li>
-        <li>Think in adoption, value, risk, and unit economics</li>
-        <li>Prioritise learning over shipping features for their own sake</li>
-        <li>Connect strategy with implementation detail</li>
+        <li>Apply security and reliability practices to real systems</li>
+        <li>Prefer clear failure handling and recoverable workflows</li>
+        <li>Keep sensitive personal data local where the product allows</li>
       </ul>
     </td>
   </tr>
@@ -81,113 +72,88 @@ Right now, I’m going deeper into **product development and agentic AI**: how t
 ## `03` · Engineering, in the real world
 
 <details open>
-<summary><b>Oracle Financial Services Software · Associate Consultant</b> <sub>— Backend, DevOps & Cloud Engineering</sub></summary>
+<summary><b>Oracle Financial Services Software · Technical Associate Consultant</b> <sub>— August 2023 to June 2026</sub></summary>
 <br/>
 
-- Helped build the Node.js backend for **Digx Deploy**, a self-service deployment orchestration platform designed for **50+ engineers**.
-- Designed REST API workflows and event-driven services for asynchronous deployments, rollback signals, health monitoring, and status reporting.
-- Built zero-touch delivery pipelines spanning Maven builds, Docker images, OCI Container Registry, and Kubernetes rollouts.
-- Worked with Jenkins, GitLab CI, SonarQube quality gates, Terraform, Ansible, patch automation, and security hardening in enterprise environments.
+- Built **Digx Deploy**, a self-service OCI deployment platform for **50+ engineers**, with rollback and live health monitoring.
+- Developed an Oracle APEX release-status hub consolidating build, deployment, and job tracking for **50+ teams**.
+- Automated release workflows with GitLab CI, Docker, and Kubernetes; developed an AI-assisted upgrade-readiness tool.
+- Automated patching, critical-CVE remediation, and WebLogic hardening, contributing to **100% OS and WebLogic patch compliance** across managed servers.
 
 </details>
 
 <details>
-<summary><b>Ai-Bharata · Backend Intern</b> <sub>— Backend & AWS</sub></summary>
+<summary><b>Ai-Bharata (AMPIY) · Backend Intern</b> <sub>— February to August 2022</sub></summary>
 <br/>
 
-- Built Node.js/Express REST APIs for a cryptocurrency trading platform, including authentication, rate limiting, error handling, and SQL query optimisation.
-- Developed an asynchronous KYC document workflow using AWS Lambda and Amazon S3.
-- Worked with AWS networking, IAM, Docker, Amazon EKS, and GitHub Actions-based delivery.
+- Built authenticated, rate-limited REST APIs and optimised SQL queries for a cryptocurrency trading platform.
+- Developed an asynchronous KYC document workflow using AWS Lambda and S3; contributed to AWS and EKS delivery infrastructure.
 
 </details>
 
 <details>
-<summary><b>iDEX – Defence Innovation Organisation · Summer Intern</b> <sub>— Digital workflow development</sub></summary>
+<summary><b>iDEX, Ministry of Defence · Summer Intern</b> <sub>— June to July 2021</sub></summary>
 <br/>
 
-- Built backend services for a digital portal supporting pre-contract workflows, with PostgreSQL-backed approval flows and Redis caching.
-- Developed a leave-management service to digitise request, approval, and record-update processes.
+- Digitised pre-contract approval workflows, built an auditable leave-request service, and added Redis caching to internal dashboards.
 
 </details>
 
-## `04` · What I’m building toward
+## `04` · Selected builds
 
 <div align="center">
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧪 Agentic AI lab</h3>
-      <p>Small, testable experiments with tool-using agents, structured workflows, retrieval, and human approval.</p>
-      <p><sub>Focus: task success · evaluation · failure handling · cost</sub></p>
+      <h3>Referral Scout</h3>
+      <p>A browser extension that brings job discovery, potential-referrer research, and personalised outreach drafts into one workflow. Messages are prepared for the user to review—not sent automatically.</p>
+      <p><sub>TypeScript · Manifest V3 · Vite · Vitest · IndexedDB</sub></p>
+      <p><a href="https://referral-scout.vercel.app/">Product</a> · <a href="https://github.com/arpitsingh6055/Referral-Scout">Source</a> · <a href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc">Edge Add-ons</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔎 Voice-of-customer → product decisions</h3>
-      <p>Explore a workflow that clusters customer feedback, surfaces recurring pain points, and drafts prioritised product opportunities for human review.</p>
-      <p><sub>Focus: traceability · evidence · prioritisation · usefulness</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧭 Product teardown notes</h3>
-      <p>Break down products through user problems, core loops, onboarding, trade-offs, metrics, and possible experiments.</p>
-      <p><sub>Focus: clear thinking · structured analysis · measurable hypotheses</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛠️ From prototype to production</h3>
-      <p>Apply engineering discipline to AI products: APIs, observability, security, testing, deployment, and operational cost.</p>
-      <p><sub>Focus: reliability · maintainability · real-world constraints</sub></p>
+      <h3>SheCare</h3>
+      <p>An offline-first Android cycle-tracking MVP. Cycle records are encrypted on-device; the app requires no account or internet permission.</p>
+      <p><sub>Flutter · Dart · SQLCipher · Android Keystore</sub></p>
+      <p><b>Early MVP; not clinically validated. Estimates should not be used as contraception.</b></p>
+      <p><a href="https://arpitsingh6055.github.io/SheCare/">Preview</a> · <a href="https://github.com/arpitsingh6055/SheCare">Source</a> · <a href="https://github.com/arpitsingh6055/SheCare/releases/download/v0.2.0/app-arm64-v8a-release.apk">Android APK (v0.2.0)</a></p>
     </td>
   </tr>
 </table>
 </div>
 
-*These are the directions I’m exploring—not claims that every project is already shipped. I’ll link working repositories here as they become ready.*
+**Small experiment:** [Pacman Master](https://packmanmaster.vercel.app/) — a JavaScript and Canvas arcade game with keyboard controls, chasing ghosts, power dots, and collision detection.
 
-## `05` · My current toolkit
+## `05` · My toolkit
 
-<div align="center">
+**Backend & data**  
+TypeScript · JavaScript · Node.js · Express · SQL · PostgreSQL · Redis
 
-**Languages & backend**  
-<img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,postgres,redis" alt="JavaScript, TypeScript, Python, Node.js, Express, PostgreSQL, Redis" />
+**Cloud & delivery**  
+AWS · OCI · Docker · Kubernetes · Terraform · Jenkins · GitLab CI · GitHub Actions
 
-**Cloud, delivery & infrastructure**  
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,jenkins,aws,git,github,linux,bash" alt="Docker, Kubernetes, Terraform, Jenkins, AWS, Git, GitHub, Linux, Bash" />
+**Product builds**  
+Flutter · Dart · SQLCipher · Android Keystore · Vite · Vitest · IndexedDB · Oracle APEX
 
-</div>
-
-<sub>My hands-on foundation is backend engineering, cloud, and delivery automation. I’m actively deepening the product and agentic-AI side; I’ll add specific AI frameworks here as I build and validate projects with them.</sub>
+<sub>Technologies listed are drawn from my work and shipped or documented projects—not a ranking of proficiency.</sub>
 
 ## `06` · GitHub activity
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Arpit6055&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub statistics for Arpit6055" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arpit6055&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages on GitHub" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Arpit6055&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</div>
+For current contributions, pinned repositories, and public project updates, see [my GitHub profile](https://github.com/arpitsingh6055). The profile’s native activity view is more dependable than externally hosted stats cards.
 
-<sub>These cards are rendered by third-party services and may occasionally be unavailable or delayed. Language statistics reflect repository contents, not overall proficiency.</sub>
+## `07` · How I work
 
-## `07` · A few principles I’m learning by doing
-
-- **Start with the user’s problem**, not the technology looking for a use case.
-- **A demo is not a product.** Reliability, recovery, evaluation, and usability matter.
-- **Agents need boundaries.** Tool permissions, observability, and human approval should be designed—not bolted on.
-- **Measure outcomes.** Track whether a solution improves task success, time, quality, adoption, or cost.
-- **Show the work.** Clear assumptions, reproducible experiments, honest limitations, and useful documentation beat hype.
+- Start with the problem and the people affected by it.
+- Make workflows understandable, observable, and recoverable.
+- Keep people in control when software is uncertain or takes consequential actions.
+- Treat security, privacy, and maintainability as product requirements.
+- Be specific about what is shipped, what is experimental, and what is not validated.
 
 ---
 
 <div align="center">
 
-### Have a useful problem to explore?
+### Building a product or workflow that needs both engineering and product thinking?
 
-I’m interested in conversations around **AI products, agentic workflows, product strategy, and engineering systems**.
-
-<a href="https://www.linkedin.com/in/arpit45"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:06B6D4,50:123C69,100:0F172A" width="100%" alt="" />
-
-<sub>Built with curiosity. Improved in public. Focused on useful things.</sub>
+[Connect on LinkedIn](https://www.linkedin.com/in/arpit45/) · [Explore my work](https://myportfolio-arpit-9005.vercel.app/)
 
 </div>
