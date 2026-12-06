@@ -1,12 +1,15 @@
+<!-- ===================== HERO ===================== -->
 <div align="center">
 
-# ARPIT SINGH
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:123C69,100:06B6D4&text=ARPIT%20SINGH&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=PRODUCT%20THINKING%20%C2%B7%20ENGINEERING%20%C2%B7%20AGENTIC%20AI&descAlignY=59&descSize=15&animation=fadeIn" width="100%" alt="Arpit Singh — Product Thinking, Engineering, Agentic AI" />
 
-**Product-minded engineer · Backend, cloud & workflow automation**
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=700&color=0891B2&center=true&vCenter=true&width=700&lines=Building+systems%2C+not+just+demos.;Learning+to+turn+customer+problems+into+products.;Exploring+reliable+agentic+AI+workflows.;From+engineering+execution+to+product+strategy."><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=700&color=0891B2&center=true&vCenter=true&width=700&lines=Building+systems%2C+not+just+demos.;Learning+to+turn+customer+problems+into+products.;Exploring+reliable+agentic+AI+workflows.;From+engineering+execution+to+product+strategy." alt="Animated introduction" /></a>
 
-I build software that makes complex workflows easier to run—from enterprise release automation to independent user-facing products.
-
-[Portfolio](https://myportfolio-arpit-9005.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/arpit45/) · [GitHub](https://github.com/arpitsingh6055) · [LeetCode](https://leetcode.com/arpit/)
+<p>
+  <a href="https://www.linkedin.com/in/arpit45"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Arpit6055"><img src="https://img.shields.io/badge/GitHub-Explore_my_work-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/arpit/"><img src="https://img.shields.io/badge/LeetCode-Problem_solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+</p>
 
 </div>
 
@@ -14,20 +17,18 @@ I build software that makes complex workflows easier to run—from enterprise re
 
 ## `01` · The short version
 
-I bring together **backend and cloud engineering, workflow automation, and hands-on product development**. At Oracle Financial Services Software, I built deployment tooling, improved release visibility, automated delivery workflows, and worked on operational security for enterprise banking products.
+I’m an **engineer by training, product thinker by intent, and builder by habit**. I’m pursuing a **PGDM (Core) at IMT Ghaziabad (2026–2028)** after working on backend systems, cloud infrastructure, deployment automation, and security in enterprise environments.
 
-I also build independent products: **Referral Scout**, a Chrome and Edge extension for job discovery, referral outreach, and application workflows; and **SheCare**, an offline-first Android cycle-tracking app built around on-device privacy.
+Right now, I’m going deeper into **product development and agentic AI**: how to find worthwhile problems, design useful workflows, build systems that can act through tools, and evaluate whether they work reliably for real users.
 
-I’m pursuing a **PGDM (Core) at IMT Ghaziabad (2026–2028)**, with an interest in connecting technical execution to product decisions and business outcomes.
-
-> **Current focus:** turn recurring user and operational problems into workflows that are useful, reliable, and safe to automate.
+> **My north star:** connect technical feasibility with customer value—and make the result measurable.
 
 <div align="center">
 <table>
   <tr>
-    <td align="center" width="33%"><b>PRODUCT & WORKFLOWS</b><br/><sub>Problem framing · Workflow design · User control</sub></td>
-    <td align="center" width="33%"><b>ENGINEERING</b><br/><sub>Backend · APIs · Cloud · Automation</sub></td>
-    <td align="center" width="33%"><b>RELIABILITY</b><br/><sub>Security · Recovery · Observability · Privacy</sub></td>
+    <td align="center" width="33%"><img src="https://img.shields.io/badge/01-PRODUCT-0F766E?style=for-the-badge" alt="Product"/><br/><b>Find the right problem</b><br/><sub>Discovery · JTBD · Prioritisation · Metrics</sub></td>
+    <td align="center" width="33%"><img src="https://img.shields.io/badge/02-AGENTIC_AI-0369A1?style=for-the-badge" alt="Agentic AI"/><br/><b>Design useful intelligence</b><br/><sub>Tool use · State · Evaluation · Guardrails</sub></td>
+    <td align="center" width="33%"><img src="https://img.shields.io/badge/03-ENGINEERING-4338CA?style=for-the-badge" alt="Engineering"/><br/><b>Make it work in reality</b><br/><sub>APIs · Cloud · Automation · Reliability</sub></td>
   </tr>
 </table>
 </div>
@@ -37,41 +38,41 @@ I’m pursuing a **PGDM (Core) at IMT Ghaziabad (2026–2028)**, with an interes
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Product & workflow design</h3>
+      <h3>🧠 Product development</h3>
       <ul>
-        <li>Translate recurring user and operational problems into usable workflows</li>
-        <li>Gather requirements and map hand-offs, approvals, and status visibility</li>
-        <li>Design for exceptions and user decisions—not only the happy path</li>
-        <li>Balance usefulness with technical and operational constraints</li>
+        <li>Customer discovery and problem framing</li>
+        <li>Jobs to Be Done, user journeys, and product requirements</li>
+        <li>Prioritisation, experiment design, and product metrics</li>
+        <li>Balancing user value, business impact, and feasibility</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 AI-supported workflows</h3>
+      <h3>🤖 Agentic AI</h3>
       <ul>
-        <li>AI-assisted upgrade-readiness and job-search workflows</li>
-        <li>Use model assistance where it improves a specific task</li>
-        <li>Keep human review around uncertain or consequential actions</li>
-        <li>Consider task success, failure handling, and user control—not just generated output</li>
+        <li>LLM tool use and multi-step workflow orchestration</li>
+        <li>Retrieval, context, memory, and state management</li>
+        <li>Evaluation, human-in-the-loop design, and guardrails</li>
+        <li>Reliability, latency, observability, and cost trade-offs</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚙️ Backend & cloud engineering</h3>
+      <h3>⚙️ Product engineering</h3>
       <ul>
-        <li>Node.js services, REST APIs, and asynchronous workflows</li>
-        <li>SQL, data handling, authentication, and rate limiting</li>
-        <li>Cloud infrastructure, containers, and CI/CD</li>
-        <li>Deployment automation and operational tooling</li>
+        <li>Backend APIs and event-driven services</li>
+        <li>Cloud-native infrastructure and CI/CD</li>
+        <li>Security, monitoring, and deployment automation</li>
+        <li>Taking a prototype toward a maintainable system</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🔐 Security & operational quality</h3>
+      <h3>📈 Business lens</h3>
       <ul>
-        <li>Patch automation, CVE remediation, and security hardening</li>
-        <li>Rollback, health monitoring, and release visibility</li>
-        <li>Encrypted on-device storage and privacy-conscious design</li>
-        <li>Clear failure states and recoverable workflows</li>
+        <li>Translate technical choices into customer outcomes</li>
+        <li>Think in adoption, value, risk, and unit economics</li>
+        <li>Prioritise learning over shipping features for their own sake</li>
+        <li>Connect strategy with implementation detail</li>
       </ul>
     </td>
   </tr>
@@ -80,108 +81,113 @@ I’m pursuing a **PGDM (Core) at IMT Ghaziabad (2026–2028)**, with an interes
 ## `03` · Engineering, in the real world
 
 <details open>
-<summary><b>Oracle Financial Services Software · Technical Associate Consultant</b> <sub>— Core & digital banking · August 2023–June 2026</sub></summary>
+<summary><b>Oracle Financial Services Software · Associate Consultant</b> <sub>— Backend, DevOps & Cloud Engineering</sub></summary>
 <br/>
 
-- Built **Digx Deploy**, a self-service OCI deployment platform for **50+ engineers**, with rollback and live health monitoring.
-- Developed an **Oracle APEX release-status hub** that consolidated build, deployment, and job tracking for **50+ teams**.
-- Automated core-banking release workflows through GitLab CI, Docker, and Kubernetes, with quality checks built into the delivery process.
-- Developed an AI-assisted upgrade-readiness tool to reduce manual patchset checks and trial-and-error during banking-software upgrades.
-- Contributed to **100% OS and WebLogic patch compliance** across managed servers through patch automation, critical-CVE remediation, and security hardening.
+- Helped build the Node.js backend for **Digx Deploy**, a self-service deployment orchestration platform designed for **50+ engineers**.
+- Designed REST API workflows and event-driven services for asynchronous deployments, rollback signals, health monitoring, and status reporting.
+- Built zero-touch delivery pipelines spanning Maven builds, Docker images, OCI Container Registry, and Kubernetes rollouts.
+- Worked with Jenkins, GitLab CI, SonarQube quality gates, Terraform, Ansible, patch automation, and security hardening in enterprise environments.
 
 </details>
 
 <details>
-<summary><b>AI-Bharata (AMPIY) · Backend Intern</b> <sub>— Backend & AWS · February–August 2022</sub></summary>
+<summary><b>Ai-Bharata · Backend Intern</b> <sub>— Backend & AWS</sub></summary>
 <br/>
 
-- Built authenticated, rate-limited Node.js/Express APIs for a cryptocurrency trading platform and optimised SQL queries for concurrent workloads.
-- Developed a serverless KYC document workflow using AWS Lambda and Amazon S3.
-- Contributed to AWS deployment infrastructure and CI/CD pipelines for releases on Amazon EKS.
+- Built Node.js/Express REST APIs for a cryptocurrency trading platform, including authentication, rate limiting, error handling, and SQL query optimisation.
+- Developed an asynchronous KYC document workflow using AWS Lambda and Amazon S3.
+- Worked with AWS networking, IAM, Docker, Amazon EKS, and GitHub Actions-based delivery.
 
 </details>
 
 <details>
-<summary><b>iDEX, Ministry of Defence · Summer Intern</b> <sub>— Digital workflow development · June–July 2021</sub></summary>
+<summary><b>iDEX – Defence Innovation Organisation · Summer Intern</b> <sub>— Digital workflow development</sub></summary>
 <br/>
 
-- Built a central portal to digitise pre-contract approval workflows for iDEX Open Challenge winners.
-- Developed an internal leave-request service with auditable request and approval records.
-- Added Redis caching to applicant lists and dashboards.
+- Built backend services for a digital portal supporting pre-contract workflows, with PostgreSQL-backed approval flows and Redis caching.
+- Developed a leave-management service to digitise request, approval, and record-update processes.
 
 </details>
 
-## `04` · Selected builds
+## `04` · What I’m building toward
 
-### 🔎 [Referral Scout](https://referral-scout.vercel.app/)
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧪 Agentic AI lab</h3>
+      <p>Small, testable experiments with tool-using agents, structured workflows, retrieval, and human approval.</p>
+      <p><sub>Focus: task success · evaluation · failure handling · cost</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔎 Voice-of-customer → product decisions</h3>
+      <p>Explore a workflow that clusters customer feedback, surfaces recurring pain points, and drafts prioritised product opportunities for human review.</p>
+      <p><sub>Focus: traceability · evidence · prioritisation · usefulness</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧭 Product teardown notes</h3>
+      <p>Break down products through user problems, core loops, onboarding, trade-offs, metrics, and possible experiments.</p>
+      <p><sub>Focus: clear thinking · structured analysis · measurable hypotheses</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ From prototype to production</h3>
+      <p>Apply engineering discipline to AI products: APIs, observability, security, testing, deployment, and operational cost.</p>
+      <p><sub>Focus: reliability · maintainability · real-world constraints</sub></p>
+    </td>
+  </tr>
+</table>
+</div>
 
-**Chrome & Edge extension · [Source code](https://github.com/arpitsingh6055/Referral-Scout) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc)**
-
-A local-first job-search assistant that brings **CV-aware job discovery, company prioritisation, potential-referrer research, outreach drafting, and application assistance** into one browser workflow.
-
-- Matches LinkedIn roles against a candidate’s CV and profile, then ranks opportunities by fit.
-- Finds potential referrers and prepares personalised outreach for the user to review.
-- Supports LinkedIn Easy Apply and **27 ATS platforms**; pauses for logins, CAPTCHAs, unfamiliar questions, and final review.
-- Uses human-in-the-loop controls so uncertain or consequential actions return to the user instead of proceeding silently.
-
-*Built with: TypeScript · Chrome/Edge Manifest V3 · Vite · IndexedDB · Vitest*
-
-### 🔒 [SheCare](https://arpitsingh6055.github.io/SheCare/)
-
-**Android preview · v0.1.0 · [Source code](https://github.com/arpitsingh6055/SheCare) · [Release notes](https://github.com/arpitsingh6055/SheCare/releases)**
-
-An offline-first cycle-tracking app designed around a simple rule: **cycle records stay on the user’s phone**.
-
-- Stores records in an encrypted SQLCipher database; no account, cloud sync, ads, trackers, or internet permission.
-- Shows estimates as ranges with an explanation of the data behind them, and withholds an estimate when cycle history is too irregular.
-- Includes cycle logging, calendar, insights, reminders, optional app lock, and encrypted backup/export.
-
-*Built with: Flutter · Dart · SQLCipher · Android Keystore*
-
-<sub>SheCare is an early Android preview, not clinically validated, and not a contraceptive method. It is not on Google Play yet.</sub>
-
-### 🕹️ [Pacman Master](https://packmanmaster.vercel.app/)
-
-A small browser-game experiment built with JavaScript and HTML5 Canvas, featuring keyboard movement, chasing ghosts, power dots, and collision detection.
+*These are the directions I’m exploring—not claims that every project is already shipped. I’ll link working repositories here as they become ready.*
 
 ## `05` · My current toolkit
 
+<div align="center">
+
 **Languages & backend**  
-`TypeScript` · `JavaScript` · `Python` · `Node.js` · `Express` · `SQL` · `PostgreSQL` · `Redis`
+<img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,postgres,redis" alt="JavaScript, TypeScript, Python, Node.js, Express, PostgreSQL, Redis" />
 
 **Cloud, delivery & infrastructure**  
-`OCI` · `AWS (Lambda, S3, EKS)` · `Docker` · `Kubernetes` · `Terraform` · `Jenkins` · `GitLab CI` · `GitHub Actions` · `Linux` · `Bash`
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,jenkins,aws,git,github,linux,bash" alt="Docker, Kubernetes, Terraform, Jenkins, AWS, Git, GitHub, Linux, Bash" />
 
-**Application & data**  
-`Flutter` · `Dart` · `SQLCipher` · `Android Keystore` · `Oracle APEX` · `Vite` · `Vitest` · `IndexedDB`
+</div>
 
-<sub>This list reflects tools used in my work and documented projects; it is not a ranking of proficiency.</sub>
+<sub>My hands-on foundation is backend engineering, cloud, and delivery automation. I’m actively deepening the product and agentic-AI side; I’ll add specific AI frameworks here as I build and validate projects with them.</sub>
 
 ## `06` · GitHub activity
 
-For current contributions, pinned repositories, and recent updates, see **[my GitHub profile](https://github.com/arpitsingh6055)**. I’ve kept this section free of third-party statistics cards so the README’s content does not depend on external SVG services or their availability.
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Arpit6055&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="GitHub statistics for Arpit6055" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arpit6055&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages on GitHub" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Arpit6055&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</div>
 
-A few repositories to start with:
+<sub>These cards are rendered by third-party services and may occasionally be unavailable or delayed. Language statistics reflect repository contents, not overall proficiency.</sub>
 
-- [Referral Scout](https://github.com/arpitsingh6055/Referral-Scout) — Chrome & Edge workflow assistant
-- [SheCare](https://github.com/arpitsingh6055/SheCare) — offline-first Android application
+## `07` · A few principles I’m learning by doing
 
-## `07` · How I work
-
-- **Start with the problem.** Understand the workflow and the people affected before choosing the technology.
-- **Design for the exception.** Logins, failed steps, missing information, and recovery paths are part of the product.
-- **Keep people in control.** Uncertain or consequential actions should have clear approval points.
-- **Treat trust as a requirement.** Security, privacy, and maintainability belong in the design from the beginning.
-- **Be precise about maturity.** Distinguish what is shipped, what is a preview, and what has not yet been validated.
+- **Start with the user’s problem**, not the technology looking for a use case.
+- **A demo is not a product.** Reliability, recovery, evaluation, and usability matter.
+- **Agents need boundaries.** Tool permissions, observability, and human approval should be designed—not bolted on.
+- **Measure outcomes.** Track whether a solution improves task success, time, quality, adoption, or cost.
+- **Show the work.** Clear assumptions, reproducible experiments, honest limitations, and useful documentation beat hype.
 
 ---
 
 <div align="center">
 
-### Have a workflow worth improving?
+### Have a useful problem to explore?
 
-I’m interested in **product engineering, fintech systems, workflow automation, and practical AI-enabled products**.
+I’m interested in conversations around **AI products, agentic workflows, product strategy, and engineering systems**.
 
-[Portfolio](https://myportfolio-arpit-9005.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/arpit45/) · [LeetCode](https://leetcode.com/arpit/)
+<a href="https://www.linkedin.com/in/arpit45"><img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:06B6D4,50:123C69,100:0F172A" width="100%" alt="" />
+
+<sub>Built with curiosity. Improved in public. Focused on useful things.</sub>
 
 </div>
