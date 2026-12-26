@@ -21,7 +21,7 @@ for theme, bg in [("light", "#ffffff"), ("dark", "#0d1117")]:
     b = re.sub(r"<picture>.*?</picture>", pick, b, flags=re.S)
     css = (css_dir / f"github-markdown-{theme}.css").read_text()
     for w in (880, 390):
-        html = (f"<html><head><meta charset=utf-8><style>{css} body{{margin:0;background:{bg}}}"
+        html = (f"<!doctype html><html><head><meta charset=utf-8><style>{css} body{{margin:0;background:{bg}}}"
                 f".markdown-body{{box-sizing:border-box;max-width:{w}px;padding:{24 if w>400 else 14}px}}</style></head>"
                 f"<body><article class='markdown-body'>{b}</article></body></html>")
         (out / f"preview-{theme}-{w}.html").write_text(html)

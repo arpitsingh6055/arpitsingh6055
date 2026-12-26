@@ -24,7 +24,7 @@ from dataclasses import dataclass
 import uharfbuzz as hb
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.pens.transformPen import TransformPen
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFilter
 
 # ---------------------------------------------------------------- tokens ----
 THEMES = {
@@ -82,22 +82,18 @@ class Face:
 @dataclass
 class Fonts:
     display: Face      # Fraunces 600
-    display_it: Face   # Fraunces 400 (soft)
     sans: Face         # Inter 400
     sans_md: Face      # Inter 500
     sans_bd: Face      # Inter 600
-    sans_xb: Face      # Inter 700
 
 
 def load_fonts(d: str) -> Fonts:
     fr, it = os.path.join(d, "Fraunces.ttf"), os.path.join(d, "Inter.ttf")
     return Fonts(
         display=Face(fr, opsz=144, wght=600, SOFT=0, WONK=0),
-        display_it=Face(fr, opsz=144, wght=400, SOFT=50, WONK=0),
         sans=Face(it, opsz=14, wght=400),
         sans_md=Face(it, opsz=14, wght=500),
         sans_bd=Face(it, opsz=14, wght=600),
-        sans_xb=Face(it, opsz=32, wght=700),
     )
 
 
@@ -109,83 +105,46 @@ def svg_doc(w: int, h: int, title: str, body: str, style: str = "") -> str:
 
 
 # ------------------------------------------------------------------ hero ----
-TIMELINE = [("2019", "Pune", "B.E. Mechanical, AIT"),
-            ("2023", "Oracle", "Banking release tooling"),
-            ("2025", "Builds", "Two products of my own"),
-            ("2026", "IMT", "PGDM, Ghaziabad")]
+# (x, y, year, label): the career drawn as a ridge profile, left to right
+ROUTE = [(48, 332, "2019", "AIT Pune"),
+         (300, 296, "2023", "Oracle"),
+         (560, 268, "2025", "Own products"),
+         (832, 214, "2026", "IMT Ghaziabad")]
+RIDGE = ("M0 346 L48 332 L96 338 L150 312 L196 322 L246 288 L300 296 L352 306 L410 270 L452 284 "
+         "L508 246 L560 268 L612 276 L668 232 L706 246 L772 196 L832 214 L880 188")
 
 
 def hero(F: Fonts, t: dict) -> str:
-    W, H = 1280, 470
-    P = 64
-    b = [f'<rect width="{W}" height="{H}" rx="22" fill="{t["bg"]}"/>',
-         f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="21.5" fill="none" stroke="{t["line"]}"/>']
-    # faint contour lines (a nod to the Sahyadri ridgelines on the portfolio)
-    ridge = []
-    for i, (amp, yy, op) in enumerate([(26, 150, .10), (34, 196, .08), (22, 242, .06)]):
-        ridge.append(f'<path d="M1010 {yy-40} C1070 {yy-40-amp} 1110 {yy-40+amp*.6} 1160 {yy-40-amp*.4} '
-                     f'S1230 {yy-40-amp} 1279 {yy-40-amp*.2}" fill="none" stroke="{t["accent"]}" '
-                     f'stroke-opacity="{op}" stroke-width="2"/>')
-    b += ridge
-    # kicker
-    b.append(f'<path fill="{t["accent"]}" d="{F.sans_bd.path("MECHANICAL ENGINEER  ·  EX-ORACLE  ·  PGDM ’28, IMT GHAZIABAD", P, 92, 17, .14)}"/>')
-    # name with amber full stop, as on the site's "AS." mark
-    name_size = 124
-    b.append(f'<path fill="{t["ink"]}" d="{F.display.path("Arpit Singh", P - 4, 212, name_size, -0.01)}"/>')
-    nx = P - 4 + F.display.width("Arpit Singh", name_size, -0.01)
-    b.append(f'<path class="dot" fill="{t["accent"]}" d="{F.display.path(".", nx + 2, 212, name_size)}"/>')
-    # one-line positioning
-    b.append(f'<path fill="{t["ink2"]}" d="{F.sans.path("I build tools that make complex workflows easier to run.", P, 270, 31)}"/>')
-    # timeline
-    ty = 362
-    x0, x1 = P + 8, W - P - 8
-    step = (x1 - x0) / (len(TIMELINE) - 1)
-    b.append(f'<line x1="{x0}" y1="{ty}" x2="{x1}" y2="{ty}" stroke="{t["line"]}" stroke-width="2"/>')
-    b.append(f'<line class="fill" x1="{x0}" y1="{ty}" x2="{x1}" y2="{ty}" stroke="{t["accent"]}" '
-             f'stroke-width="2" stroke-dasharray="{x1-x0:.0f}" stroke-dashoffset="0"/>')
-    for i, (yr, lbl, sub) in enumerate(TIMELINE):
-        cx = x0 + i * step
-        anchor = "start" if i == 0 else ("end" if i == len(TIMELINE) - 1 else "middle")
-        tx = cx - 8 if anchor == "start" else (cx + 8 if anchor == "end" else cx)
-        b.append(f'<g class="n n{i}"><circle cx="{cx:.1f}" cy="{ty}" r="9" fill="{t["bg"]}" stroke="{t["accent"]}" stroke-width="2"/>'
-                 f'<circle cx="{cx:.1f}" cy="{ty}" r="4.5" fill="{t["accent"]}"/></g>')
-        b.append(f'<path fill="{t["ink3"]}" d="{F.sans_bd.path(yr, tx, ty - 26, 16, .06, anchor)}"/>')
-        b.append(f'<path fill="{t["ink"]}" d="{F.sans_bd.path(lbl, tx, ty + 44, 22, 0, anchor)}"/>')
-        b.append(f'<path fill="{t["ink3"]}" d="{F.sans.path(sub, tx, ty + 72, 17, 0, anchor)}"/>')
-    # motion: the timeline draws itself once; nothing moves for reduced-motion users
-    L = x1 - x0
-    style = (f".fill{{animation:draw 2.4s cubic-bezier(.16,.84,.24,1) .3s backwards}}"
-             ".n{animation:on .5s ease backwards}"
-             + "".join(f".n{i}{{animation-delay:{.3 + i*0.75:.2f}s}}" for i in range(4)) +
-             f"@keyframes draw{{from{{stroke-dashoffset:{L:.0f}}}}}@keyframes on{{from{{opacity:.25}}}}"
-             "@media (prefers-reduced-motion:reduce){.fill,.n{animation:none}}")
-    alt = ("Arpit Singh. Mechanical engineer, ex-Oracle, PGDM 2028 at IMT Ghaziabad. "
-           "I build tools that make complex workflows easier to run. "
-           "Timeline: 2019 Pune, 2023 Oracle, 2025 independent builds, 2026 IMT.")
-    return svg_doc(W, H, alt, "".join(b), style)
-
-
-# --------------------------------------------------------------- numbers ----
-NUMBERS = [("50+", "teams on the release", "hub I built at Oracle"),
-           ("100%", "OS and WebLogic", "patch compliance"),
-           ("2", "products of my own,", "one live on Edge"),
-           ("360 km", "Pune to Shirdi and", "back, by bicycle")]
-
-
-def numbers(F: Fonts, t: dict) -> str:
-    W, H = 1280, 206
-    cw = W / 4
-    b = [f'<rect width="{W}" height="{H}" rx="18" fill="{t["surface"]}"/>',
+    """880 px wide, the width of a profile README, so text is 1:1 on desktop and still legible on a phone."""
+    W, H, P = 880, 420, 44
+    b = [f'<clipPath id="c"><rect width="{W}" height="{H}" rx="18"/></clipPath>'
+         f'<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{t["accent"]}" stop-opacity=".16"/>'
+         f'<stop offset="1" stop-color="{t["accent"]}" stop-opacity="0"/></linearGradient>',
+         f'<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="{t["bg"]}"/>'
+         f'<path d="{RIDGE} L880 420 L0 420 Z" fill="url(#g)"/></g>',
          f'<rect x=".5" y=".5" width="{W-1}" height="{H-1}" rx="17.5" fill="none" stroke="{t["line"]}"/>']
-    for i, (big, l1, l2) in enumerate(NUMBERS):
-        x = i * cw + 40
-        if i:
-            b.append(f'<line x1="{i*cw:.0f}" y1="34" x2="{i*cw:.0f}" y2="{H-34}" stroke="{t["line"]}"/>')
-        b.append(f'<path fill="{t["accent"]}" d="{F.display.path(big, x, 96, 62, -0.01)}"/>')
-        b.append(f'<path fill="{t["ink2"]}" d="{F.sans.path(l1, x, 136, 22)}"/>')
-        b.append(f'<path fill="{t["ink2"]}" d="{F.sans.path(l2, x, 166, 22)}"/>')
-    alt = "; ".join(f"{a} {b_} {c}" for a, b_, c in NUMBERS)
-    return svg_doc(W, H, alt, "".join(b))
+    size = 92
+    b.append(f'<path fill="{t["ink"]}" d="{F.display.path("Arpit Singh", P - 3, 112, size, -0.01)}"/>')
+    nx = P - 3 + F.display.width("Arpit Singh", size, -0.01)
+    b.append(f'<path fill="{t["accent"]}" d="{F.display.path(".", nx + 2, 112, size)}"/>')
+    b.append(f'<path fill="{t["ink2"]}" d="{F.sans.path("I build tools that make", P, 160, 27)}"/>')
+    b.append(f'<path fill="{t["ink2"]}" d="{F.sans.path("complex workflows easier to run.", P, 195, 27)}"/>')
+    b.append(f'<path class="ridge" pathLength="1" d="{RIDGE}" fill="none" stroke="{t["accent"]}" '
+             f'stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="1" stroke-dashoffset="0"/>')
+    for i, (x, y, year, label) in enumerate(ROUTE):
+        anchor = "start" if i == 0 else ("end" if i == len(ROUTE) - 1 else "middle")
+        tx = x - 4 if anchor == "start" else (x + 4 if anchor == "end" else x)
+        b.append(f'<line x1="{x}" y1="{y+10}" x2="{x}" y2="352" stroke="{t["line"]}" stroke-width="1.5"/>'
+                 f'<circle cx="{x}" cy="{y}" r="7" fill="{t["bg"]}" stroke="{t["accent"]}" stroke-width="2.5"/>')
+        b.append(f'<path fill="{t["ink3"]}" d="{F.sans_md.path(year, tx, 376, 19, 0, anchor)}"/>')
+        b.append(f'<path fill="{t["ink"]}" d="{F.sans_bd.path(label, tx, 401, 21, 0, anchor)}"/>')
+    # the ridge draws itself once; nothing moves for people who ask for reduced motion
+    style = (".ridge{animation:draw 1.8s cubic-bezier(.22,1,.36,1) .2s backwards}"
+             "@keyframes draw{from{stroke-dashoffset:1}}"
+             "@media (prefers-reduced-motion:reduce){.ridge{animation:none}}")
+    alt = ("Arpit Singh. I build tools that make complex workflows easier to run. "
+           "2019 AIT Pune, 2023 Oracle, 2025 own products, 2026 IMT Ghaziabad.")
+    return svg_doc(W, H, alt, "".join(b), style)
 
 
 # --------------------------------------------------------------- buttons ----
@@ -220,13 +179,9 @@ ICONS = {  # 16x16 line icons, drawn for this README
 }
 
 
-# -------------------------------------------------------------- showcases ----
-def _rounded(im: Image.Image, r: int) -> Image.Image:
-    m = Image.new("L", im.size, 0)
-    ImageDraw.Draw(m).rounded_rectangle([0, 0, im.width - 1, im.height - 1], r, fill=255)
-    out = im.convert("RGBA")
-    out.putalpha(m)
-    return out
+# ----------------------------------------------------------------- panels ----
+# Drawn at 2x for the 880 px README column. Captions are Markdown text, not pixels.
+PW = 1760
 
 
 def _hex(c: str):
@@ -234,80 +189,51 @@ def _hex(c: str):
     return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
 
 
-def showcase(shots: list[tuple[str, str]], t: dict, F_path: str, out: str,
-             crop_h_ratio: float, shot_w: int = 340, gap: int = 44, crop_top: float = 0) -> None:
-    """Three product screens on a brand panel, with a caption under each."""
-    pad_x, pad_top, cap_h, pad_bot = 70, 56, 58, 22
-    ims = []
-    for path, _ in shots:
+def _rounded(im: Image.Image, r: int) -> Image.Image:
+    m = Image.new("L", (im.width * 2, im.height * 2), 0)
+    ImageDraw.Draw(m).rounded_rectangle([0, 0, m.width - 1, m.height - 1], r * 2, fill=255)
+    out = im.convert("RGBA")
+    out.putalpha(m.resize(im.size, Image.LANCZOS))
+    return out
+
+
+def panel(t: dict, height: int, shots: list[tuple[str, int, int, int]], out: str, radius: int = 24,
+          trim: tuple[int, int, int, int] = (0, 0, 0, 0)) -> None:
+    """Place screenshots (path, x, y, width) on a brand panel, later ones on top; they may run off its edges.
+
+    `trim` cuts source pixels off the left, top, right and bottom of every screenshot first.
+    """
+    canvas = Image.new("RGBA", (PW, height), _hex(t["chip"]) + (255,))
+    dark = t is THEMES["dark"]
+    for path, x, y, w in shots:
         im = Image.open(path).convert("RGB")
-        top = int(im.height * crop_top)
-        im = im.crop((0, top, im.width, top + int(im.width * crop_h_ratio)))
-        im = im.resize((shot_w, int(shot_w * crop_h_ratio)), Image.LANCZOS)
-        ims.append(im)
-    sh = ims[0].height
-    W = pad_x * 2 + shot_w * len(ims) + gap * (len(ims) - 1)
-    H = pad_top + sh + cap_h + pad_bot
-    S = 2  # supersample for crisp corners and text
-    canvas = Image.new("RGBA", (W * S, H * S), _hex(t["surface"]) + (255,))
-    d = ImageDraw.Draw(canvas)
-    d.rounded_rectangle([0, 0, W * S - 1, H * S - 1], 22 * S, outline=_hex(t["line"]), width=S)
-    font = ImageFont.truetype(F_path, 17 * S)
-    try:
-        font.set_variation_by_axes([14, 500])
-    except Exception:
-        pass
-    x = pad_x
-    for im, (_, cap) in zip(ims, shots):
-        big = im.resize((im.width * S, im.height * S), Image.LANCZOS)
-        shadow = Image.new("RGBA", (big.width + 60 * S, big.height + 60 * S), (0, 0, 0, 0))
-        ImageDraw.Draw(shadow).rounded_rectangle(
-            [30 * S, 36 * S, 30 * S + big.width, 36 * S + big.height], 18 * S,
-            fill=(0, 0, 0, 110 if t is THEMES["dark"] else 46))
-        shadow = shadow.filter(ImageFilter.GaussianBlur(14 * S))
-        canvas.alpha_composite(shadow, ((x - 30) * S, (pad_top - 30) * S))
-        rb = _rounded(big, 18 * S)
-        canvas.alpha_composite(rb, (x * S, pad_top * S))
-        d.rounded_rectangle([x * S, pad_top * S, x * S + big.width - 1, pad_top * S + big.height - 1],
-                            18 * S, outline=_hex(t["line"]), width=S)
-        tw = d.textlength(cap, font=font)
-        d.text((x * S + (big.width - tw) / 2, (pad_top + sh + 22) * S), cap, font=font,
-               fill=_hex(t["ink3"]))
-        x += shot_w + gap
-    canvas = canvas.resize((W, H), Image.LANCZOS)
-    # transparent outside the rounded panel so corners sit cleanly on GitHub's background
-    canvas = _rounded(canvas.convert("RGB"), 22)
-    canvas.save(out, "WEBP", quality=90, method=6)
+        im = im.crop((trim[0], trim[1], im.width - trim[2], im.height - trim[3]))
+        im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
+        shadow = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        ImageDraw.Draw(shadow).rounded_rectangle([x, y + 14, x + w, y + 14 + im.height], radius,
+                                                 fill=(0, 0, 0, 130 if dark else 52))
+        canvas.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(26)))
+        layer = Image.new("RGBA", canvas.size, (0, 0, 0, 0))
+        layer.paste(_rounded(im, radius), (x, y))
+        ImageDraw.Draw(layer).rounded_rectangle([x, y, x + w - 1, y + im.height - 1], radius,
+                                                outline=_hex(t["line"]) + (255,), width=2)
+        canvas.alpha_composite(layer)
+    ImageDraw.Draw(canvas).rounded_rectangle([0, 0, PW - 1, height - 1], 36, outline=_hex(t["line"]) + (255,), width=2)
+    _rounded(canvas.convert("RGB"), 36).save(out, "WEBP", quality=86, method=6)
 
 
-def photo_strip(photos: list[tuple[str, str]], t: dict, F_path: str, out: str) -> None:
-    """Three outside-work photos at a common height, captioned."""
-    h, gap, pad, cap_h = 300, 16, 0, 50
-    fw = 400
-    framed = []
-    for p, _ in photos:
+def photo_strip(photos: list[str], out: str) -> None:
+    """Three photos at one height with transparent gaps, so one file works on light and dark pages."""
+    gap, h = 24, 440
+    w = (PW - 2 * gap) // 3
+    canvas = Image.new("RGBA", (PW, h), (0, 0, 0, 0))
+    for i, p in enumerate(photos):
         im = Image.open(p).convert("RGB")
-        r = max(fw / im.width, h / im.height)
+        r = max(w / im.width, h / im.height)
         im = im.resize((round(im.width * r), round(im.height * r)), Image.LANCZOS)
-        l, tp = (im.width - fw) // 2, int((im.height - h) * 0.45)
-        framed.append(im.crop((l, tp, l + fw, tp + h)))
-    W = sum(i.width for i in framed) + gap * (len(framed) - 1)
-    H = h + cap_h
-    S = 2
-    canvas = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
-    d = ImageDraw.Draw(canvas)
-    font = ImageFont.truetype(F_path, 21 * S)
-    try:
-        font.set_variation_by_axes([14, 400])
-    except Exception:
-        pass
-    x = 0
-    for im, (_, cap) in zip(framed, photos):
-        big = _rounded(im.resize((im.width * S, im.height * S), Image.LANCZOS), 14 * S)
-        canvas.alpha_composite(big, (x * S, 0))
-        d.text((x * S + 2 * S, (h + 14) * S), cap, font=font, fill=_hex(t["ink3"]) + (255,))
-        x += im.width + gap
-    canvas.resize((W, H), Image.LANCZOS).save(out, "WEBP", quality=88, method=6)
+        left, top = (im.width - w) // 2, int((im.height - h) * 0.45)
+        canvas.paste(_rounded(im.crop((left, top, left + w, top + h)), 24), (i * (w + gap), 0))
+    canvas.save(out, "WEBP", quality=82, method=6)
 
 
 # ------------------------------------------------------------------ main ----
@@ -318,38 +244,33 @@ def main() -> None:
     ap.add_argument("--out", default="assets")
     a = ap.parse_args()
     F = load_fonts(a.fonts)
-    inter = os.path.join(a.fonts, "Inter.ttf")
     os.makedirs(os.path.join(a.out, "buttons"), exist_ok=True)
     ph = lambda *p: os.path.join(a.photos, *p)
 
     for name, t in THEMES.items():
         open(os.path.join(a.out, f"hero-{name}.svg"), "w").write(hero(F, t))
-        open(os.path.join(a.out, f"numbers-{name}.svg"), "w").write(numbers(F, t))
         for key, label, kind, icon in [
             ("portfolio", "Portfolio", "primary", "globe"),
             ("linkedin", "LinkedIn", "ghost", "in"),
             ("cv", "CV (PDF)", "ghost", "doc"),
             ("email", "Email", "ghost", "mail"),
-            ("leetcode", "LeetCode", "ghost", "code"),
             ("site", "Live site", "ghost", "globe"),
             ("edge", "Edge Add-ons", "primary", "edge"),
             ("source", "Source", "ghost", "code"),
-            ("apk", "APK v0.2.0", "primary", "dl"),
+            ("apk", "Android APK", "primary", "dl"),
+            ("windows", "Windows preview", "primary", "dl"),
         ]:
             open(os.path.join(a.out, "buttons", f"{key}-{name}.svg"), "w").write(button(F, label, kind, t, icon))
-        showcase([(ph("rs-home.png"), "Home: the four-step flow"),
-                  (ph("rs-jobs.png"), "Jobs: pipeline per company"),
-                  (ph("rs-tracker.png"), "Live search, dark mode")],
-                 t, inter, os.path.join(a.out, f"referral-scout-{name}.webp"), crop_h_ratio=1.62)
-        showcase([(ph("sc-today.png"), "Today: an estimate, with its basis"),
-                  (ph("sc-calendar.png"), "Calendar: estimates are dashed"),
-                  (ph("sc-insights.png"), "Insights: cycle-to-cycle")],
-                 t, inter, os.path.join(a.out, f"shecare-{name}.webp"), crop_h_ratio=1.62, crop_top=0.034)
-        photo_strip([(ph("shirdi.webp"), "Pune to Shirdi and back, 360 km · Feb 2020"),
-                     (ph("trail.webp"), "Himalayan trek · May 2025"),
-                     (ph("pawna-sunset.webp"), "Pawna Lake at sunset · Mar 2026")],
-                    t, inter, os.path.join(a.out, f"outside-{name}.webp"))
-
+        panel(t, 1000, [(ph(f"rs-jobs-{name}.png"), 64, 72, 1250), (ph(f"rs-people-{name}.png"), 1130, 200, 540)],
+              os.path.join(a.out, f"referral-scout-{name}.webp"))
+        panel(t, 900, [(ph("sc-today.png"), 100, 72, 470), (ph("sc-calendar.png"), 645, 72, 470),
+                       (ph("sc-insights.png"), 1190, 72, 470)],
+              os.path.join(a.out, f"shecare-{name}.webp"), radius=36,
+              trim=(0, 66, 0, 126))  # Android status and navigation bars
+        panel(t, 960, [(ph("vp-write.png"), 660, 72, 1010), (ph("vp-app.png"), 90, 226, 1056)],
+              os.path.join(a.out, f"veilprompter-{name}.webp"), radius=30,
+              trim=(10, 10, 12, 12))  # the desktop behind the app window
+    photo_strip([ph("shirdi.webp"), ph("trail.webp"), ph("pawna-sunset.webp")], os.path.join(a.out, "outside.webp"))
 
 if __name__ == "__main__":
     main()
