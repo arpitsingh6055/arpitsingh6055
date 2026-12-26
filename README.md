@@ -11,16 +11,23 @@ I spent nearly three years at Oracle building the tools that release its banking
 
 ### Referral Scout
 
-**A browser extension that keeps every job, the people who could refer you, and your next step in one place.** Live on Microsoft Edge Add-ons.
+**A job search is a chain: the job, the right person to ask, the conversation, the next step. Referral Scout keeps that chain in one place, beside LinkedIn.** It is a free browser extension, live on Microsoft Edge Add-ons.
+
+It is built on 18 interviews with MBA students and working professionals. Fifteen of them had lost a contact, a reply or a whole opportunity along the way, and nine kept no record outside LinkedIn. Replies often took more than a week, and by then the context was gone.
 
 <a href="https://referral-scout.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/referral-scout-dark.webp"><img src="./assets/referral-scout-light.webp" width="100%" alt="Referral Scout with sample data: a dashboard of jobs ranked against a CV, and the side panel with a drafted invitation waiting for approval."></picture></a>
 
-- **Finds and ranks jobs.** Searches LinkedIn and ten other job sites, then scores each job against your CV with a reason.
-- **Finds the person to ask.** Looks for recruiters, the hiring team and alumni at the company, and drafts a short note to each. By default, nothing is sent until you approve it.
-- **Fills the application.** Works on LinkedIn Easy Apply and on hiring systems such as Workday, Greenhouse and Lever. By default, you press Submit.
-- **Keeps your data with you.** Your CV, jobs and messages are stored in your browser. AI runs through your own ChatGPT, Gemini or Claude account.
+| Where a job search breaks | What Referral Scout does |
+| :-- | :-- |
+| Too many listings, and no sense of which ones fit | Searches LinkedIn and ten other job sites, reads each description against your CV, and says why a job fits |
+| You don't know who to ask | Finds recruiters, the hiring team and alumni at the company, and suggests who to contact first |
+| Vague requests get ignored | Drafts a short note about this role for this person, for you to edit and approve |
+| A reply comes two weeks later, and you have forgotten which job it was about | Keeps people, messages and status on the job's own page, and helps you reply with that context |
+| Every application asks for the same details again | Fills LinkedIn Easy Apply and hiring systems such as Workday, Greenhouse and Lever, and asks you when it is unsure |
 
-TypeScript, Manifest V3, Vite, IndexedDB · 1,569 automated tests
+**The decision that shaped it:** the product does the legwork, and you make the calls. By default, no message goes out until you approve it, and you press Submit on every application. Your CV, jobs and messages are stored in your browser, and the AI runs through your own ChatGPT, Gemini or Claude account.
+
+TypeScript, Manifest V3, Vite, IndexedDB · 1,569 automated tests · [Read the product brief](https://github.com/arpitsingh6055/Referral-Scout/blob/job-search-automation-v2/docs/product-walkthrough.md)
 
 <a href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/edge-dark.svg"><img src="./assets/buttons/edge-light.svg" height="40" alt="Get Referral Scout on Microsoft Edge Add-ons"></picture></a>
 <a href="https://referral-scout.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/site-dark.svg"><img src="./assets/buttons/site-light.svg" height="40" alt="Referral Scout website"></picture></a>
@@ -70,7 +77,7 @@ I worked on FLEXCUBE and OBDX, Oracle's core and digital banking products, where
 
 | The problem | What I built | The result |
 | :-- | :-- | :-- |
-| Deployments needed manual cloud steps | **Digx Deploy**, a self-service platform for OCI with rollback and live health checks | Used by 50+ engineers |
+| Deployments needed manual cloud steps | **Digx Deploy**, a self-service platform for OCI with rollback and live health checks | Used by 50+ teams |
 | Release status was scattered and updated by hand | **A release-status hub** in Oracle APEX for builds, deployments and jobs | Used by 50+ teams |
 | Upgrades meant checking patchsets one by one | **An upgrade-readiness tool** using agentic AI | Built to replace the manual checks |
 | Release steps were run by hand | **Zero-touch pipelines** in GitLab CI, Docker and Kubernetes | Releases automated end to end, with quality checks built in |
@@ -96,6 +103,7 @@ I worked on FLEXCUBE and OBDX, Oracle's core and digital banking products, where
 
 - [**PranaTwin-T2D**](https://github.com/arpitsingh6055/PranaTwin_T2D_Project) is a research prototype for the Happiest Health Digital Twin Challenge 2026. It forecasts glucose 15 to 120 minutes ahead from a synthetic health record and a replayed wearable stream. It is not for patient care. *Python, FastAPI, scikit-learn, React*
 - [**Kashi toll study**](https://github.com/arpitsingh6055/DAIB_PROJECT) is a group project that asks whether a toll plaza should cut its traffic and revenue targets when a new expressway opens beside it. It compares forecasting models on FASTag data. *Python*
+- [**Coursera quiz automation**](https://github.com/arpitsingh6055/coursera-ai-study-assistant) is a Chrome extension that automates Coursera quizzes with ChatGPT, Claude or Gemini, using your own account. *JavaScript*
 - [**Pacman Master**](https://packmanmaster.vercel.app/) is a Pac-Man game you can play in the browser. *JavaScript, Canvas*
 
 ## The business side

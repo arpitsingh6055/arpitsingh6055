@@ -37,6 +37,8 @@ python tools/build_assets.py --fonts fonts --photos src --out assets
 | --- | --- | --- |
 | Referral Scout: 1,569 tests | `npx vitest run` on `job-search-automation-v2`, version 0.76.1: all passed, 119 files | 26 Dec 2026 |
 | Referral Scout: LinkedIn and ten other job sites; approval and Submit are the defaults | Its README and side panel | 26 Dec 2026 |
+| Referral Scout: 18 interviews, 15 lost something, 9 kept no record | Its `docs/product-walkthrough.md`, section 11 | 27 Dec 2026 |
+| Digx Deploy: 50+ teams | CV, confirmed by Arpit | 27 Dec 2026 |
 | SheCare: 110 tests | README on `dev`; the count of tests in `app/test` matches and CI passed. The v0.2.0 APK predates 24 of them | 26 Dec 2026 |
 | SheCare screens | Taken before the unmerged `redesign/2026-glass` branch. Replace them when that ships | 26 Dec 2026 |
 | VeilPrompter: preview, unsigned | Its README and releases | 26 Dec 2026 |
