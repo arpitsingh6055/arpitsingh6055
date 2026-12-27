@@ -26,7 +26,7 @@ python tools/build_assets.py --fonts fonts --photos src --out assets
 | --- | --- |
 | `rs-jobs-{light,dark}.png`, `rs-people-{light,dark}.png` | `tools/capture_referral_scout.js`, run against a Referral-Scout checkout |
 | `sc-today.png`, `sc-calendar.png`, `sc-insights.png` | SheCare: `docs/screenshots/after/c05_today.png`, `c08_calendar.png`, `c09_insights.png` |
-| `vp-app.png`, `vp-write.png` | VeilPrompter: `docs/images/app.png`, `write.png` |
+| `vp-app.png`, `vp-write.png` | TELEPROMPTER: `docs/images/app.png`, `write.png` |
 | `shirdi.webp`, `trail.webp`, `pawna-sunset.webp` | MY_PORTFOLIO: `assets/img/` |
 
 `python tools/preview.py . <github-markdown-css dir> <out dir>` writes light/dark, desktop/mobile HTML previews.

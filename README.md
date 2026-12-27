@@ -56,7 +56,7 @@ Flutter, Dart, SQLCipher, Android Keystore · 110 automated tests in the current
 
 **A teleprompter for Windows that stays out of screen shares and recordings.** You read your notes, and your audience sees only your slides.
 
-<a href="https://github.com/arpitsingh6055/VeilPrompter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/veilprompter-dark.webp"><img src="./assets/veilprompter-light.webp" width="100%" alt="VeilPrompter: a script being read in the floating window, with the Hidden state switched on, and the screen for writing a script behind it."></picture></a>
+<a href="https://arpitsingh6055.github.io/TELEPROMPTER/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/veilprompter-dark.webp"><img src="./assets/veilprompter-light.webp" width="100%" alt="VeilPrompter: a script being read in the floating window, with the Hidden state switched on, and the screen for writing a script behind it."></picture></a>
 
 - **Checks itself.** While it is hidden, the app captures the screen and looks for its own window. It shows green only if it is not there.
 - **Follows your voice.** The script scrolls as you speak and waits when you go off it. Speech recognition runs on your PC, in English.
@@ -64,8 +64,9 @@ Flutter, Dart, SQLCipher, Android Keystore · 110 automated tests in the current
 
 C++, Win32, Direct2D · no account and no network code
 
-<a href="https://github.com/arpitsingh6055/VeilPrompter/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/windows-dark.svg"><img src="./assets/buttons/windows-light.svg" height="40" alt="Download the VeilPrompter preview for Windows"></picture></a>
-<a href="https://github.com/arpitsingh6055/VeilPrompter"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/source-dark.svg"><img src="./assets/buttons/source-light.svg" height="40" alt="VeilPrompter source code"></picture></a>
+<a href="https://github.com/arpitsingh6055/TELEPROMPTER/releases"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/windows-dark.svg"><img src="./assets/buttons/windows-light.svg" height="40" alt="Download the VeilPrompter preview for Windows"></picture></a>
+<a href="https://arpitsingh6055.github.io/TELEPROMPTER/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/site-dark.svg"><img src="./assets/buttons/site-light.svg" height="40" alt="VeilPrompter website"></picture></a>
+<a href="https://github.com/arpitsingh6055/TELEPROMPTER"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/buttons/source-dark.svg"><img src="./assets/buttons/source-light.svg" height="40" alt="VeilPrompter source code"></picture></a>
 
 > [!NOTE]
 > VeilPrompter is a preview and is not signed yet, so Windows may warn you before it runs.
